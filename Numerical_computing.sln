@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.33423.256
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Numerical_computing", "Numerical_computing.csproj", "{87E663EB-F17F-4807-BED4-0C437396D7BD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{87E663EB-F17F-4807-BED4-0C437396D7BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{87E663EB-F17F-4807-BED4-0C437396D7BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{87E663EB-F17F-4807-BED4-0C437396D7BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{87E663EB-F17F-4807-BED4-0C437396D7BD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BB17FA94-DA01-45D5-ACC0-5736724D0CCA}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,3 @@
+C:\Users\asima\source\repos\Numerical_computing\obj\Debug\Numerical_computing.csproj.AssemblyReference.cache
+C:\Users\asima\source\repos\Numerical_computing\obj\Debug\App.g.cs
+C:\Users\asima\source\repos\Numerical_computing\obj\Debug\Numerical_computing_MarkupCompile.cache
